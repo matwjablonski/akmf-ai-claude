@@ -4,7 +4,7 @@ body { margin: 0; }
 main { max-width: 880px; margin: 0 auto; padding: 32px 18px 64px; }
 header { margin-bottom: 28px; }
 header h1 { margin: 0; font-size: 2.6rem; }
-header p:last-child { color: #56657a; }
+header p:not(.eyebrow) { color: #56657a; }
 .eyebrow { margin: 0 0 8px; color: #325b9b; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; font-size: .75rem; }
 .panel { background: white; border: 1px solid #dce3ed; border-radius: 12px; padding: 24px; margin-bottom: 18px; box-shadow: 0 4px 20px #1a2b4510; }
 h2 { margin: 0 0 18px; font-size: 1.25rem; }
@@ -19,7 +19,7 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
 .actions { display: flex; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 20px; }
 .section-heading label { margin: 0; min-width: 180px; }
-#message { min-height: 1.4em; color: #a32e34; }
+#message, #contacts-message { min-height: 1.4em; color: #a32e34; }
 #task-list { list-style: none; padding: 0; margin: 0; }
 #task-list li { border-top: 1px solid #e4e9f0; padding: 18px 0; }
 .task-top { display: flex; justify-content: space-between; align-items: start; gap: 16px; }
@@ -30,3 +30,14 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-
 .task-controls select { margin-top: 6px; }
 .task-controls button { margin-top: 6px; }
 @media (max-width: 620px) { .section-heading, .task-top { display: block; } .section-heading label, .task-controls { margin-top: 12px; } }
+.main-nav { display: flex; gap: 8px; margin-top: 16px; }
+.main-nav a { padding: 8px 14px; border: 1px solid #2453a4; border-radius: 6px; color: #2453a4; font-weight: 600; text-decoration: none; background: white; }
+.main-nav a[aria-current="page"] { background: #2453a4; color: white; }
+.main-nav a:focus-visible, .contact a:focus-visible { outline: 3px solid #e8a633; outline-offset: 2px; }
+#contact-list { list-style: none; padding: 0; margin: 0; }
+.contact { display: flex; gap: 16px; align-items: center; border-top: 1px solid #e4e9f0; padding: 16px 0; }
+.contact h3 { margin: 0; font-size: 1.05rem; }
+.contact p { margin: 2px 0 0; }
+.contact-role { color: #56657a; }
+.contact-details a { color: #2453a4; }
+.avatar { flex: none; width: 44px; height: 44px; border-radius: 50%; background: #dce7f7; color: #173a77; display: grid; place-items: center; font-weight: 700; }
